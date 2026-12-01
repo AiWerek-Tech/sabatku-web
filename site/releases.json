@@ -1,18 +1,39 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.4",
-  "latestVersionCode": 26,
+  "latestVersion": "1.0.5",
+  "latestVersionCode": 27,
   "channel": "google-play-closed",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "1.0.5",
+      "versionCode": 27,
+      "date": "2026-12-01",
+      "track": "play-closed",
+      "badgeId": "Kandidat produksi · Terbaru",
+      "badgeEn": "Release candidate · Latest",
+      "headlineId": "Suara pembaca alami offline, Roh Nubuat & OneVoice27, Widget Audio, Ikon 3D, serta penguatan keamanan & stabilitas produksi",
+      "headlineEn": "Offline neural read-aloud, Spirit of Prophecy & OneVoice27, Audio Widget, 3D icons, and production stability & security hardening",
+      "notesId": [
+        "Suara pembaca alami offline (Supertonic 3 Indonesia & Kokoro 82M Inggris) lengkap dengan bilah pemutar bawah, antrean bacaan, kontrol media Android, Widget Pemutar Audio baru (total 6 widget), serta pelepasan memori otomatis saat idle.",
+        "Ruang khusus Roh Nubuat dan OneVoice27 (88 rencana bacaan, doa Our 5 terisolasi per akun, dan tautan resmi terverifikasi), ditambah gaya ikon menu 3D opsional di Pengaturan dan tampilan responsif untuk ponsel kecil, tablet, IFP, dan Smart TV.",
+        "Perbaikan stabilitas & keamanan produksi: kompatibilitas widget Android 8–11, konsistensi sinkronisasi profil cloud, kebijakan HTTPS ketat (anti-cleartext & anti-downgrade SSL), akurasi GPS & normalisasi lokasi Sabat, serta peningkatan aksesibilitas target sentuh 48dp."
+      ],
+      "notesEn": [
+        "Offline neural read-aloud voices (Supertonic 3 Indonesian & Kokoro 82M English) with bottom player bar, reading queue, Android media controls, new Audio Player Widget (6 widgets total), and automatic idle memory cleanup.",
+        "Dedicated Spirit of Prophecy and OneVoice27 hubs (88-day reading plan, per-account private Our 5 prayer list, verified official links), optional 3D menu icon style in Settings, and refined responsive layouts for small phones, tablets, IFPs, and Smart TVs.",
+        "Production stability & security hardening: Android 8–11 widget compatibility, guaranteed cloud profile sync consistency, strict HTTPS-only transport policy, refined Sabbath GPS location accuracy, and 48dp touch-target accessibility upgrades."
+      ],
+      "url": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan"
+    },
+    {
       "versionName": "1.0.4",
       "versionCode": 26,
       "date": "2026-11-27",
       "track": "play-closed",
-      "badgeId": "Pengujian tertutup · Terbaru",
-      "badgeEn": "Closed testing · Latest",
+      "badgeId": "Pengujian tertutup",
+      "badgeEn": "Closed testing",
       "headlineId": "Widget modern, 38 Ayat Hari Sabat, Notifikasi pintar, Daftar Isi editorial & tampilan Tablet/IFP",
       "headlineEn": "Modern widgets, 38 Sabbath Bible passages, smart notifications, editorial book TOC & Tablet/IFP layout",
       "notesId": [
@@ -320,5 +341,5 @@
       "summaryNoteEn": "Retrospective summary of capabilities developed across beta01 through beta07."
     }
   ],
-  "apkDownloadUrl": "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.2-debug/SabatKu-1.0.2-debug.apk"
+  "apkDownloadUrl": "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.4-debug/SabatKu-1.0.4-debug.apk"
 }

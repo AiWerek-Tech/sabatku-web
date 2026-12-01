@@ -1,5 +1,18 @@
 const DEFAULT_CATALOG = "https://aiwerek-tech.github.io/sabatku-books/catalog.json";
-const catalogUrl = new URLSearchParams(location.search).get("catalog") || DEFAULT_CATALOG;
+const TRUSTED_CATALOG_HOST = "aiwerek-tech.github.io";
+const TRUSTED_CATALOG_PREFIXES = ["/sabatku-books/", "/sabatku-lessons/"];
+function resolveTrustedCatalogUrl(raw) {
+  if (!raw) return DEFAULT_CATALOG;
+  const parsed = new URL(raw, location.href);
+  if (parsed.username || parsed.password) throw new Error("URL katalog tidak diizinkan.");
+  const isLocalPreview = (parsed.hostname === "localhost" || parsed.hostname === "127.0.0.1") && parsed.origin === location.origin;
+  const isTrustedRemote = parsed.protocol === "https:" && parsed.hostname === TRUSTED_CATALOG_HOST &&
+    TRUSTED_CATALOG_PREFIXES.some(prefix => parsed.pathname.startsWith(prefix)) && parsed.pathname.endsWith(".json");
+  if (!isTrustedRemote && !isLocalPreview) throw new Error("Katalog buku hanya diperbolehkan dari host resmi SabatKu.");
+  return parsed.href;
+}
+let catalogUrl = DEFAULT_CATALOG;
+const requestedCatalogParam = new URLSearchParams(location.search).get("catalog");
 const list = document.querySelector("#book-list");
 const status = document.querySelector("#status");
 const reader = document.querySelector("#reader");
@@ -179,7 +192,9 @@ function renderList() {
     image.className = "cover";
     image.alt = "";
     image.loading = "lazy";
-    if (book.cover?.path) image.src = safeUrl(book.cover.path, catalogUrl);
+    if (book.cover?.path) {
+      try { image.src = safeUrl(book.cover.path, catalogUrl); } catch { /* skip invalid cover URL */ }
+    }
     const copy = document.createElement("span");
     copy.className = "work-copy";
     copy.append(text("span", book.title, "book-title"), text("span", book.author || "Penulis", "book-meta"), text("span", editionStatus(book), "book-meta"));
@@ -221,7 +236,7 @@ async function loadCatalog() {
   status.textContent = "Memuat katalog…";
   status.classList.remove("error");
   try {
-    if (new URL(catalogUrl).protocol !== "https:") throw new Error("Katalog buku harus memakai HTTPS.");
+    catalogUrl = resolveTrustedCatalogUrl(requestedCatalogParam);
     const catalog = await getJson(catalogUrl);
     if (catalog.schemaVersion !== "sabatku-library-v1" || catalog.domain !== "books" || !Array.isArray(catalog.entries)) throw new Error("Format katalog buku tidak didukung.");
     taxonomyLabels = new Map();
@@ -287,32 +302,6 @@ function renderMarkdown(markdown, container, locale = "id") {
     listNode = null; paragraph.push(line.trim());
   }
   flush(); flushTable();
-}
-
-function addEditionChoices(container, book) {
-  const siblings = books.filter(item => item.workId === book.workId && item.id !== book.id);
-  if (!siblings.length) return;
-  const section = document.createElement("section");
-  section.className = "edition-languages";
-  section.append(text("h3", "Edisi bahasa"));
-  const chips = document.createElement("div");
-  chips.className = "edition-chips";
-  for (const locale of ["id", "en"]) {
-    const edition = books.find(item => item.workId === book.workId && item.locale.toLowerCase() === locale);
-    if (!edition) {
-      const unavailable = text("span", `${locale.toUpperCase()} · belum tersedia`, "edition-chip unavailable");
-      unavailable.setAttribute("aria-disabled", "true");
-      chips.append(unavailable);
-    } else {
-      const choose = text("button", localeName(locale), "edition-chip");
-      choose.type = "button";
-      choose.setAttribute("aria-current", edition.id === book.id ? "true" : "false");
-      choose.addEventListener("click", () => openBook(edition));
-      chips.append(choose);
-    }
-  }
-  section.append(chips);
-  container.append(section);
 }
 
 function addClassification(container, book) {
@@ -480,6 +469,7 @@ async function openChapter(book, node, destination) {
     const bytes = new Uint8Array(await response.arrayBuffer());
     if (request !== readerRequest) return;
     if (bytes.byteLength !== node.content.bytes || bytes.byteLength > 2 * 1024 * 1024) throw new Error("Ukuran bab tidak sesuai manifest.");
+    if (!globalThis.crypto?.subtle) throw new Error("Peramban ini memerlukan konteks HTTPS aman untuk memverifikasi integritas bab.");
     const digest = [...new Uint8Array(await crypto.subtle.digest("SHA-256", bytes))].map(value => value.toString(16).padStart(2, "0")).join("");
     if (request !== readerRequest) return;
     if (digest !== node.content.sha256) throw new Error("Checksum bab tidak cocok.");
@@ -538,8 +528,12 @@ function openRequestedBook() {
   const locale = params.get("locale") || document.documentElement.lang || "id";
   const book = books.find(item => item.workId === workId && item.locale.toLowerCase() === locale.toLowerCase());
   if (!book) { status.textContent = `Edisi ${localeName(locale)} untuk buku ini belum tersedia.`; return; }
-  const rawChapter = params.get("chapter");
-  const chapterId = rawChapter ? (/^chapter-\d{1,3}$/.test(rawChapter) ? rawChapter : `chapter-${String(Number(rawChapter)).padStart(2, "0")}`) : null;
+  const rawChapter = params.get("chapter")?.trim();
+  const chapterId = rawChapter
+    ? (/^chapter-\d{1,3}$/.test(rawChapter)
+        ? rawChapter
+        : (/^\d{1,3}$/.test(rawChapter) ? `chapter-${rawChapter.padStart(2, "0")}` : null))
+    : null;
   openBook(book, chapterId ? { chapterId } : {});
 }
 

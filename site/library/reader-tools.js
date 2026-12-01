@@ -83,6 +83,7 @@ function setupBookReaderTools(book, chapter, body, toolbar) {
         if (end <= start) continue;
         const range = document.createRange(); range.setStart(piece.node, start); range.setEnd(piece.node, end);
         const mark = document.createElement("mark"); mark.className = "reader-highlight"; mark.style.backgroundColor = BOOK_COLORS[saved.color] || BOOK_COLORS.yellow;
+        mark.dataset.annBlock = String(saved.block); mark.dataset.annStart = String(saved.start); mark.dataset.annEnd = String(saved.end);
         if (saved.note) { mark.title = saved.note; mark.setAttribute("aria-label", `${range.toString()}. Catatan: ${saved.note}`); }
         range.surroundContents(mark);
       }
@@ -132,8 +133,23 @@ function setupBookReaderTools(book, chapter, body, toolbar) {
   body.addEventListener("keyup", readSelection, options);
   body.addEventListener("click", event => {
     const mark = event.target.closest("mark.reader-highlight"); if (!mark || !mark.title || event.target.closest("a") || !window.getSelection()?.isCollapsed) return;
-    const dialog = document.createElement("dialog"); dialog.className = "reader-dialog"; dialog.append(text("h3", "Catatan saya"), text("p", mark.title));
-    const close = text("button", "Tutup"); close.type = "button"; close.addEventListener("click", () => dialog.close()); dialog.append(close);
+    const blockIdx = Number(mark.dataset.annBlock); const startPos = Number(mark.dataset.annStart); const endPos = Number(mark.dataset.annEnd);
+    const matchAnnotation = item => item.block === blockIdx && item.start === startPos && item.end === endPos;
+    const dialog = document.createElement("dialog"); dialog.className = "reader-dialog";
+    const input = document.createElement("textarea"); input.rows = 4; input.maxLength = 4000; input.value = mark.title; input.setAttribute("aria-label", "Catatan saya");
+    const saveBtn = text("button", "Simpan"); saveBtn.type = "button";
+    saveBtn.addEventListener("click", () => {
+      const nextNote = input.value.trim();
+      annotations = annotations.map(item => matchAnnotation(item) ? { ...item, note: nextNote } : item);
+      persist(); dialog.close();
+    });
+    const deleteBtn = text("button", "Hapus"); deleteBtn.type = "button";
+    deleteBtn.addEventListener("click", () => {
+      annotations = annotations.filter(item => !matchAnnotation(item));
+      persist(); dialog.close();
+    });
+    const close = text("button", "Tutup"); close.type = "button"; close.addEventListener("click", () => dialog.close());
+    dialog.append(text("h3", "Catatan saya"), input, saveBtn, deleteBtn, close);
     dialog.addEventListener("close", () => dialog.remove()); document.body.append(dialog); dialog.showModal();
   }, options);
   paint();
