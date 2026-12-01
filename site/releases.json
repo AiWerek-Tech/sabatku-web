@@ -2,28 +2,30 @@
   "schemaVersion": 1,
   "latestVersion": "1.0.5",
   "latestVersionCode": 27,
-  "channel": "google-play-closed",
+  "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
       "versionName": "1.0.5",
       "versionCode": 27,
-      "date": "2026-12-01",
-      "track": "play-closed",
-      "badgeId": "Kandidat produksi · Terbaru",
-      "badgeEn": "Release candidate · Latest",
+      "date": "2026-12-02",
+      "track": "play-production",
+      "badgeId": "Rilis produksi · Terbaru",
+      "badgeEn": "Production release · Latest",
       "headlineId": "Suara pembaca alami offline, Roh Nubuat & OneVoice27, Widget Audio, Ikon 3D, serta penguatan keamanan & stabilitas produksi",
       "headlineEn": "Offline neural read-aloud, Spirit of Prophecy & OneVoice27, Audio Widget, 3D icons, and production stability & security hardening",
       "notesId": [
-        "Suara pembaca alami offline (Supertonic 3 Indonesia & Kokoro 82M Inggris) lengkap dengan bilah pemutar bawah, antrean bacaan, kontrol media Android, Widget Pemutar Audio baru (total 6 widget), serta pelepasan memori otomatis saat idle.",
-        "Ruang khusus Roh Nubuat dan OneVoice27 (88 rencana bacaan, doa Our 5 terisolasi per akun, dan tautan resmi terverifikasi), ditambah gaya ikon menu 3D opsional di Pengaturan dan tampilan responsif untuk ponsel kecil, tablet, IFP, dan Smart TV.",
-        "Perbaikan stabilitas & keamanan produksi: kompatibilitas widget Android 8–11, konsistensi sinkronisasi profil cloud, kebijakan HTTPS ketat (anti-cleartext & anti-downgrade SSL), akurasi GPS & normalisasi lokasi Sabat, serta peningkatan aksesibilitas target sentuh 48dp."
+        "Suara pembaca alami offline (Supertonic 3 Indonesia & Kokoro 82M Inggris) dengan bilah pemutar bawah, antrean bacaan, kontrol media layar kunci/Bluetooth, Widget Pemutar Audio baru (total 6 widget), serta pelepasan memori otomatis saat idle.",
+        "Ruang khusus Roh Nubuat (termasuk All Things New edisi Indonesia & The Great Controversy Inggris offline), panel Kelola Unduhan Buku baru, serta OneVoice27 (rencana 78 minggu 2026–2027, renungan harian otomatis & catatan doa Our 5 lokal di perangkat).",
+        "Gaya ikon menu 3D opsional di Pengaturan, penyempurnaan audio latar & 8 slide PDF Pekan Doa Penatalayanan 2026, toolbar Alkitab adaptif, dan tampilan responsif dari ponsel kecil hingga Tablet, IFP, dan Smart TV.",
+        "Penguatan keamanan & stabilitas produksi: kebijakan HTTPS ketat, validasi SHA-256 sinkronisasi cloud Firestore, kompatibilitas widget Android 8–16, akurasi GPS & normalisasi lokasi Sabat, serta peningkatan target sentuh 48dp."
       ],
       "notesEn": [
-        "Offline neural read-aloud voices (Supertonic 3 Indonesian & Kokoro 82M English) with bottom player bar, reading queue, Android media controls, new Audio Player Widget (6 widgets total), and automatic idle memory cleanup.",
-        "Dedicated Spirit of Prophecy and OneVoice27 hubs (88-day reading plan, per-account private Our 5 prayer list, verified official links), optional 3D menu icon style in Settings, and refined responsive layouts for small phones, tablets, IFPs, and Smart TVs.",
-        "Production stability & security hardening: Android 8–11 widget compatibility, guaranteed cloud profile sync consistency, strict HTTPS-only transport policy, refined Sabbath GPS location accuracy, and 48dp touch-target accessibility upgrades."
+        "Offline neural read-aloud voices (Supertonic 3 Indonesian & Kokoro 82M English) with bottom player bar, reading queue, lock-screen/Bluetooth media controls, new Audio Player Widget (6 widgets total), and automatic idle memory cleanup.",
+        "Dedicated Spirit of Prophecy hub (including offline Indonesian All Things New & English The Great Controversy), new Book Downloads manager, and OneVoice27 (78-week 2026–2027 plan, daily devotionals & on-device Our 5 prayer notes).",
+        "Optional 3D menu icon style in Settings, uninterrupted Week of Prayer background audio & 8 Stewardship 2026 slide PDFs, adaptive Bible toolbar, and responsive layouts from compact/zoomed phones to Tablets, IFPs, and Smart TVs.",
+        "Production stability & security hardening: strict HTTPS-only transport, SHA-256 verified Firestore study-data sync, Android 8–16 widget compatibility, refined Sabbath GPS location accuracy, and 48dp touch-target accessibility upgrades."
       ],
       "url": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan"
     },
@@ -341,5 +343,5 @@
       "summaryNoteEn": "Retrospective summary of capabilities developed across beta01 through beta07."
     }
   ],
-  "apkDownloadUrl": "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.4-debug/SabatKu-1.0.4-debug.apk"
+  "apkDownloadUrl": "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.5/SabatKu-1.0.5.apk"
 }

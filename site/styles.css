@@ -48,6 +48,8 @@ h1, h2, h3 { font-family: var(--display); }
 .button-gold { color: var(--navy); background: var(--gold); }
 .button-navy { color: white; background: var(--navy); }
 .button-quiet { color: white; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); }
+.button-outline { color: var(--navy); background: rgba(7,26,50,.04); border: 1px solid rgba(7,26,50,.22); }
+.button-outline:hover { background: rgba(7,26,50,.09); }
 .button-full { width: 100%; }
 .release-note { color: rgba(255,255,255,.56); font-size: 11px; }
 .release-note .status-pip { width: 6px; height: 6px; background: #9bd6b1; box-shadow: none; }
