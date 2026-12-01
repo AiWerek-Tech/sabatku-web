@@ -24,13 +24,22 @@ class AccountPageChecksTest(unittest.TestCase):
             destination = self.site / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_text("", encoding="utf-8")
-        self.android = root / "android"
         navigation = Path("app/src/main/java/id/sabatku/app/navigation")
         actual_android = source.parents[1] / "sabatku-android"
-        for name in ("AccountPrivacy.kt", "DeveloperSupport.kt"):
-            destination = self.android / navigation / name
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            destination.write_text((actual_android / navigation / name).read_text(encoding="utf-8"), encoding="utf-8")
+        if (actual_android / navigation / "AccountPrivacy.kt").is_file() and (
+            actual_android / navigation / "DeveloperSupport.kt"
+        ).is_file():
+            self.android = root / "android"
+            for name in ("AccountPrivacy.kt", "DeveloperSupport.kt"):
+                destination = self.android / navigation / name
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_text((actual_android / navigation / name).read_text(encoding="utf-8"), encoding="utf-8")
+        else:
+            self.android = None
+
+    def _require_android(self):
+        if self.android is None:
+            self.skipTest("Sibling sabatku-android repo not present")
 
     def replace(self, relative, old, new):
         path = self.site / relative
@@ -39,6 +48,7 @@ class AccountPageChecksTest(unittest.TestCase):
         path.write_text(text.replace(old, new), encoding="utf-8")
 
     def test_current_pages_and_android_templates_agree(self):
+        self._require_android()
         self.assertEqual("PASS", audit(self.site, self.android)["android_parity"])
 
     def test_wrong_email_recipient_is_rejected(self):
@@ -73,11 +83,13 @@ class AccountPageChecksTest(unittest.TestCase):
             audit(self.site)
 
     def test_changed_deletion_template_is_detected(self):
+        self._require_android()
         self.replace("delete-account/index.html", "body=Please%20delete", "body=Please%20change")
         with self.assertRaisesRegex(ValueError, "templates differ"):
             audit(self.site, self.android)
 
     def test_changed_android_voice_policy_is_detected(self):
+        self._require_android()
         path = self.android / "app/src/main/java/id/sabatku/app/navigation/AccountPrivacy.kt"
         text = path.read_text(encoding="utf-8")
         path.write_text(text.replace("Reminder playback requires an installed offline voice.", "Missing disclosure."), encoding="utf-8")
@@ -85,6 +97,7 @@ class AccountPageChecksTest(unittest.TestCase):
             audit(self.site, self.android)
 
     def test_changed_service_deadline_is_detected(self):
+        self._require_android()
         self.replace("delete-account/index.html", "within 7 business days", "within 8 business days")
         with self.assertRaisesRegex(ValueError, "service target differs"):
             audit(self.site, self.android)

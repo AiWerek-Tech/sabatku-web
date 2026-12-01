@@ -29,12 +29,16 @@ class ReleaseNotesCheckTests(unittest.TestCase):
         )
         self.assertEqual([], errors)
 
-    def _copy_minimal_fixture(self, tmp: Path) -> tuple[Path, Path]:
+    def _copy_minimal_fixture(self, tmp: Path, include_android: bool = True) -> tuple[Path, Path | None]:
         web_dir = tmp / "web"
-        android_dir = tmp / "android"
         (web_dir / "site").mkdir(parents=True)
         shutil.copy2(WEB_ROOT / "site" / "releases.json", web_dir / "site" / "releases.json")
         shutil.copy2(WEB_ROOT / "site" / "index.html", web_dir / "site" / "index.html")
+        if not include_android:
+            return web_dir, None
+        if not ANDROID_ROOT.is_dir():
+            self.skipTest("Sibling sabatku-android repo not present")
+        android_dir = tmp / "android"
         (android_dir / "app" / "src" / "main" / "java" / "id" / "sabatku" / "app" / "update").mkdir(parents=True)
         shutil.copy2(ANDROID_ROOT / "app" / "build.gradle.kts", android_dir / "app" / "build.gradle.kts")
         shutil.copy2(
@@ -45,7 +49,7 @@ class ReleaseNotesCheckTests(unittest.TestCase):
 
     def test_rejects_apk_link_or_untrusted_host(self) -> None:
         with tempfile.TemporaryDirectory() as td:
-            web_dir, _ = self._copy_minimal_fixture(Path(td))
+            web_dir, _ = self._copy_minimal_fixture(Path(td), include_android=False)
             payload = json.loads((web_dir / "site" / "releases.json").read_text(encoding="utf-8"))
             payload["releases"][0]["url"] = "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.2/sabatku.apk"
             (web_dir / "site" / "releases.json").write_text(json.dumps(payload), encoding="utf-8")
