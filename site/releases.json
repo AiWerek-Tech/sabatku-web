@@ -1,18 +1,39 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.5",
-  "latestVersionCode": 27,
+  "latestVersion": "1.0.6",
+  "latestVersionCode": 28,
   "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "1.0.6",
+      "versionCode": 28,
+      "date": "2026-12-02",
+      "track": "play-production",
+      "badgeId": "Google Play",
+      "badgeEn": "Google Play",
+      "headlineId": "Pemeriksaan usia dan privasi keluarga",
+      "headlineEn": "Age check and family privacy",
+      "notesId": [
+        "SabatKu memeriksa usia di perangkat tanpa menyimpan tanggal lahir. Materi dan progres belajar tetap bisa digunakan secara lokal.",
+        "Login Google, sinkronisasi cloud, lokasi otomatis, pengenalan suara, tautan Spotify, dan grup WhatsApp publik memerlukan hasil pemeriksaan dewasa.",
+        "Gunakan perkiraan lokasi perangkat atau pilih kota secara manual untuk waktu Sabat."
+      ],
+      "notesEn": [
+        "SabatKu checks age on the device without storing the date of birth. Study materials and progress remain available locally.",
+        "Google sign-in, cloud sync, automatic location, speech recognition, Spotify links, and the public WhatsApp group require an adult result.",
+        "Use approximate device location or choose a city manually for Sabbath times."
+      ],
+      "url": "https://play.google.com/store/apps/details?id=id.sabatku.app"
+    },
+    {
       "versionName": "1.0.5",
       "versionCode": 27,
       "date": "2026-12-02",
       "track": "play-production",
-      "badgeId": "Rilis produksi · Terbaru",
-      "badgeEn": "Production release · Latest",
+      "badgeId": "Rilis produksi sebelumnya",
+      "badgeEn": "Previous production release",
       "headlineId": "Suara pembaca alami offline, Roh Nubuat & OneVoice27, Widget Audio, Ikon 3D, serta penguatan keamanan & stabilitas produksi",
       "headlineEn": "Offline neural read-aloud, Spirit of Prophecy & OneVoice27, Audio Widget, 3D icons, and production stability & security hardening",
       "notesId": [

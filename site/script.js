@@ -61,12 +61,12 @@ fetch('releases.json', { cache: 'no-cache' })
         const pip = document.createElement('span');
         pip.className = 'status-pip';
         const channelLabel = feed.channel === "google-play-production"
-          ? "Rilis produksi · Google Play & APK resmi"
-          : (feed.channel === "google-play-closed" ? "Pengujian tertutup Google Play" : "Google Play");
+          ? "Google Play"
+          : feed.channel === "github-release"
+            ? "APK resmi di GitHub"
+            : (feed.channel === "google-play-closed" ? "Pengujian tertutup Google Play" : "Google Play");
         heroRelease.append(pip, ` Versi ${latestRelease.versionName} (${latestRelease.versionCode}) · ${channelLabel} · Android 8.0 ke atas`);
       }
-      const mobileTitle = document.querySelector('.mobile-download strong');
-      if (mobileTitle) mobileTitle.textContent = `SabatKu ${latestRelease.versionName}`;
     }
 
     const changelogSection = document.querySelector('#pembaruan');
