@@ -61,7 +61,7 @@ fetch('releases.json', { cache: 'no-cache' })
         const pip = document.createElement('span');
         pip.className = 'status-pip';
         const channelLabel = feed.channel === "google-play-production"
-          ? "Google Play"
+          ? "Rilis produksi · Google Play & APK resmi"
           : feed.channel === "github-release"
             ? "APK resmi di GitHub"
             : (feed.channel === "google-play-closed" ? "Pengujian tertutup Google Play" : "Google Play");

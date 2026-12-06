@@ -1,18 +1,41 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.6",
-  "latestVersionCode": 28,
+  "latestVersion": "1.0.7",
+  "latestVersionCode": 29,
   "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "1.0.7",
+      "versionCode": 29,
+      "date": "2026-12-06",
+      "track": "play-production",
+      "badgeId": "Rilis produksi · Terbaru",
+      "badgeEn": "Production release · Latest",
+      "headlineId": "Pemulihan login Google, Pengelola Unduhan Sekolah Sabat, Kotak Masuk Notifikasi & Ketuk Ganda Tema Cepat",
+      "headlineEn": "Google sign-in restored, Sabbath School Downloads Manager, Notifications Inbox & Quick Double-Tap Theme",
+      "notesId": [
+        "Login Google dan akses profil kembali langsung tersedia tanpa pemeriksaan tanggal lahir; jika profil sempat tidak tampil setelah 1.0.6, buka kartu profil tersimpan atau masuk dengan akun Google yang sama.",
+        "Pengelola Unduhan Offline Sekolah Sabat baru untuk memantau, mengunduh, dan membersihkan materi pelajaran per kelas dan triwulan.",
+        "Halaman Kotak Masuk Notifikasi baru dengan pencarian, filter, arsip, penanda, geser cepat, dan opsi bersihkan riwayat, serta kartu pembaruan Google Play di dalam aplikasi.",
+        "Ketuk ganda cepat untuk berganti tema Gelap/Terang saat membaca sambil menjaga pilihan kertas bacaan, kustomisasi kartu OneVoice27 di Beranda, seleksi teks buku lebih rapi, serta peningkatan edge-to-edge Android 15/16."
+      ],
+      "notesEn": [
+        "Google sign-in and direct profile access are restored without the birth-date check; if your profile disappeared after 1.0.6, open your saved profile card or sign in with the same Google account.",
+        "New Sabbath School Offline Downloads Manager to monitor, download, and clean up lessons by class and quarter.",
+        "Revamped Notifications Inbox with search, filters, archive, bookmarks, swipe gestures, history cleanup, and an upgraded Google Play in-app update experience.",
+        "Quick double-tap Dark/Light theme switching while reading (preserving paper preferences), customizable OneVoice27 Home cards, refined book text selection, and Android 15/16 edge-to-edge polish."
+      ],
+      "url": "https://github.com/AiWerek-Tech/sabatku-web/releases/tag/v1.0.7"
+    },
+    {
       "versionName": "1.0.6",
       "versionCode": 28,
       "date": "2026-12-02",
       "track": "play-production",
-      "badgeId": "Google Play",
-      "badgeEn": "Google Play",
+      "badgeId": "Rilis sebelumnya",
+      "badgeEn": "Previous release",
       "headlineId": "Pemeriksaan usia dan privasi keluarga",
       "headlineEn": "Age check and family privacy",
       "notesId": [
@@ -364,5 +387,5 @@
       "summaryNoteEn": "Retrospective summary of capabilities developed across beta01 through beta07."
     }
   ],
-  "apkDownloadUrl": "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.5/SabatKu-1.0.5.apk"
+  "apkDownloadUrl": "https://github.com/AiWerek-Tech/sabatku-web/releases/download/v1.0.7/SabatKu-1.0.7.apk"
 }
