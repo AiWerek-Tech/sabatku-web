@@ -1,18 +1,47 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.0.7",
-  "latestVersionCode": 29,
+  "latestVersion": "2.0.0",
+  "latestVersionCode": 30,
   "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "2.0.0",
+      "versionCode": 30,
+      "date": "2026-12-10",
+      "track": "play-production",
+      "badgeId": "Rilis mayor · Terbaru",
+      "badgeEn": "Major release · Latest",
+      "headlineId": "Pembaruan Brand Total, Buku Lagu 5 Edisi, Radio Advent Live & AWR, Audio Alkitab, Kustomisasi Navigasi & Browser Internal",
+      "headlineEn": "Full Brand Refresh, 5-Edition Songbook, Live Adventist Radio & AWR, Bible Audio, Navigation Customization & In-App Browser",
+      "notesId": [
+        "Pembaruan total identitas brand SabatKu: ikon aplikasi adaptif 3D baru, simbol dan logo resmi baru yang seragam di aplikasi Android, situs web, dan dokumentasi.",
+        "Modul baru Buku Lagu (5 edisi resmi · 2.081 lagu dengan logo masing-masing): Lagu Sion Edisi Lengkap, Lagu Sion Edisi Lama, Pelangi Kasih, SDA Hymnal, dan Advent Youth Sing lengkap dengan 73 koleksi resmi, 25 tema, pemisahan bahasa Indonesia/Inggris, kisah lagu harian, serta Koleksi & Susunan Acara yang tersusun otomatis sesuai bahasa pilihan.",
+        "Pemutar instrumen MIDI profesional online & offline (1.358 lagu terverifikasi, paket offline hanya 1,6 MB) dengan pilih putar per bait, Mixer Paduan Suara 4 suara SATB, atur tempo & transposisi nada, Garpu Tala offline untuk lagu tanpa MIDI, Mode Akor Monospace + saran Capo, editor akor pribadi, partitur resolusi tinggi (ketuk ganda lirik), Slide Proyektor dengan auto-slide MIDI & dukungan layar ganda (HDMI/Cast), serta berbagi/impor susunan ibadah via WhatsApp.",
+        "Integrasi langsung lagu Sekolah Sabat Anak & Remaja (Alive in Jesus, Junior PowerPoints, Real-Time Faith, Cornerstone) ke lagu terkait di Buku Lagu, lengkap dengan navigasi Kembali 1 ketuk langsung ke pelajaran Sekolah Sabat yang sedang dibuka.",
+        "Modul baru Dengar Radio Advent (31 stasiun resmi Indonesia & Global + Renungan Harian AWR Indonesia) lengkap dengan kartu cepat di Dashboard utama, prioritas otomatis sesuai bahasa aplikasi (stasiun Indonesia di mode ID, stasiun Global di mode EN), jadwal siaran EPG, metadata siaran langsung, pengingat program, sleep timer, mode hemat data, serta equalizer spektrum audio real-time yang mengikuti suara asli.",
+        "Fitur baru Audio Alkitab terintegrasi serta halaman pengaturan Menu & Navigasi baru untuk mengatur pintasan bilah navigasi bawah dan urutan menu Jelajahi SabatKu.",
+        "Seluruh tautan web kini dibuka langsung di browser internal aplikasi yang aman, equalizer audio pengingat Doa 777 & Sabat tersinkronisasi ke suara asli, ditambah peningkatan stabilitas unduhan offline buku dan sinkronisasi konten produksi."
+      ],
+      "notesEn": [
+        "Complete SabatKu brand refresh: new 3D adaptive app icon, refreshed symbol, and unified horizontal/vertical logos across Android, Web, and documentation.",
+        "New Songbook module (5 official editions · 2,081 hymns with dedicated book logos): Lagu Sion Complete, Lagu Sion Old Edition, Pelangi Kasih, SDA Hymnal, and Advent Youth Sing featuring 73 official collections, 25 themes, clean Indonesian/English separation, daily hymn stories, and language-prioritized Collections & Worship Setlists.",
+        "Professional online/offline MIDI accompaniment player (1,358 verified tracks, 1.6 MB offline pack) with verse-by-verse playback, 4-Voice SATB Choir Mixer, tempo & key transpose, offline Pitch Pipe fallback for songs without MIDI, Monospace Chord Mode with Capo advisor & personal chord editor, high-res sheet music (double-tap lyrics), Worship Slide Presenter with MIDI auto-slide & dual-display projector support (HDMI/Cast), and WhatsApp setlist share/import.",
+        "Direct Children & Youth Sabbath School song bridge (Alive in Jesus, Junior PowerPoints, Real-Time Faith, Cornerstone) to matched Songbook options, with 1-tap Back returning straight to your open Sabbath School lesson.",
+        "New Listen to Radio module (31 official Indonesian & Global Adventist stations + AWR Indonesia Daily Devotional) with a Main Dashboard quick card, automatic app-language priority (Indonesian stations in ID mode, Global stations in EN mode), EPG broadcast schedules, live metadata, program reminders, sleep timer, data-saver mode, and a true real-time PCM audio-reactive equalizer.",
+        "Integrated Bible Audio playback plus a new Menu & Navigation settings screen to customize bottom bar shortcuts and Explore menu ordering.",
+        "All web links now open directly inside SabatKu's secure in-app browser, Prayer 777 & Sabbath reminder audio equalizers track actual audio energy, and offline book downloads & content sync received production hardening."
+      ],
+      "url": "https://github.com/AiWerek-Tech/sabatku-web/releases/tag/v2.0.0"
+    },
+    {
       "versionName": "1.0.7",
       "versionCode": 29,
       "date": "2026-12-06",
       "track": "play-production",
-      "badgeId": "Rilis produksi · Terbaru",
-      "badgeEn": "Production release · Latest",
+      "badgeId": "Rilis sebelumnya",
+      "badgeEn": "Previous release",
       "headlineId": "Pemulihan login Google, Pengelola Unduhan Sekolah Sabat, Kotak Masuk Notifikasi & Ketuk Ganda Tema Cepat",
       "headlineEn": "Google sign-in restored, Sabbath School Downloads Manager, Notifications Inbox & Quick Double-Tap Theme",
       "notesId": [
