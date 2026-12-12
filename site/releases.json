@@ -1,18 +1,45 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "2.0.0",
-  "latestVersionCode": 30,
+  "latestVersion": "2.1.0",
+  "latestVersionCode": 31,
   "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "2.1.0",
+      "versionCode": 31,
+      "date": "2026-12-13",
+      "track": "play-production",
+      "badgeId": "Rilis fitur · Terbaru",
+      "badgeEn": "Feature release · Latest",
+      "headlineId": "Dashboard Sanctuary 3.0 & Sacred Horizon, 119 Versi Alkitab Offline, Leksikon Bahasa Asli Indonesia & Atlas Peta Alkitab",
+      "headlineEn": "Sanctuary 3.0 Dashboard & Sacred Horizon, 119 Offline Bibles, Bilingual Greek/Hebrew Lexicon & Interactive Bible Atlas",
+      "notesId": [
+        "Perombakan Dashboard Sanctuary 3.0 dengan Sacred Horizon kontekstual berbasis lokasi pengguna (transisi foto regional otomatis, penyimpanan offline otomatis, serta pengaturan durasi & visibilitas), prioritas fokus harian otomatis (Renungan Pagi pukul 00.00–08.00 & Sekolah Sabat 08.00–23.59), Streak Sekolah Sabat terintegrasi, hitung mundur hari menuju Sabat, dan transisi tema Terang/Gelap yang halus.",
+        "Pustaka Alkitab Multi-Versi Offline (119 terjemahan Indonesia, 31 Bahasa Daerah Nusantara, Inggris & dunia) lengkap dengan tampilan daftar ringkas, pengurutan cerdas sesuai bahasa pengguna, judul perikop lintas versi, serta default bahasa otomatis (TB untuk Indonesia, KJV untuk Inggris).",
+        "Mode Bandingkan Versi modern: tampilan Bawah Ayat (Interleaved) dan Layar Terpisah ala SABDA (Vertikal & Horizontal dengan garis seret pemisah, tukar cepat, dan gulir tersinkronisasi).",
+        "Paket Studi Bahasa Asli v2 (Ibrani/Aram PL & Yunani PB, 19.570 entri Leksikon Strong's, morfologi, dan konkordansi 66 kitab offline) kini dilengkapi terjemahan arti kata & definisi leksikon Bahasa Indonesia (dengan opsi lihat teks asli STEPBible Inggris) serta terintegrasi langsung per ayat pada bilah pilih ayat, Alat ayat, dan Hub Studi.",
+        "Atlas & Peta Alkitab Interaktif Offline-First berisi 78 lokasi dan rute perjalanan Alkitab yang terhubung secara presisi dengan ayat & pasal yang sedang dibaca tanpa kecocokan palsu.",
+        "Penyempurnaan UI/UX lainnya: pemisahan tiga ikon menu suara Alkitab (Bacakan pasal, Suara pembaca, dan Audio dramatis khusus versi TB), sinkronisasi penanda hari saat usap pelajaran Sekolah Sabat antar edisi terkait, serta perbaikan navigasi langsung ke bacaan dan tombol Kembali pada OneVoice27."
+      ],
+      "notesEn": [
+        "Sanctuary 3.0 Dashboard redesign featuring location-aware Sacred Horizon regional photos (auto-transition, offline caching, duration & toggle settings), automatic daily rhythm priority (Morning Devotional 00:00–08:00 & Sabbath School 08:00–23:59), integrated Sabbath School Streak, multi-day Sabbath countdown, and smooth Light/Dark theme transitions.",
+        "Multi-Version Offline Bible Library (119 translations across Indonesian, 31 regional Indonesian languages, English & global editions) with compact rows, smart language-aware sorting, universal pericope headings, and automatic language defaults (TB for Indonesian, KJV for English).",
+        "Modern Compare Versions workspace supporting Interleaved (under-verse) mode and SABDA-style vertical & horizontal Split-Screen with draggable divider, quick version swap, and synchronized scrolling.",
+        "Original Language Study Pack v2 (Hebrew/Aramaic OT & Koine Greek NT, 19,570 Strong's Lexicon entries, morphology, and 66-book offline concordance) now includes Indonesian glosses & lexicon definitions alongside English STEPBible reference, integrated per verse directly in the selection bar, Verse Tools, and Study Hub.",
+        "Interactive Offline-First Bible Atlas & Maps with 78 biblical locations and missionary journeys grounded precisely to your active chapter and selected verses.",
+        "Additional UX polish: distinct audio menu icons (Read aloud, Reader voice, and TB-only Dramatized audio), fixed Sabbath School day-tab sync when swiping across related editions, and direct reading open & Back navigation fixes for OneVoice27."
+      ],
+      "url": "https://github.com/AiWerek-Tech/sabatku-web/releases/tag/v2.1.0"
+    },
+    {
       "versionName": "2.0.0",
       "versionCode": 30,
       "date": "2026-12-10",
       "track": "play-production",
-      "badgeId": "Rilis mayor · Terbaru",
-      "badgeEn": "Major release · Latest",
+      "badgeId": "Rilis mayor sebelumnya",
+      "badgeEn": "Previous major release",
       "headlineId": "Pembaruan Brand Total, Buku Lagu 5 Edisi, Radio Advent Live & AWR, Audio Alkitab, Kustomisasi Navigasi & Browser Internal",
       "headlineEn": "Full Brand Refresh, 5-Edition Songbook, Live Adventist Radio & AWR, Bible Audio, Navigation Customization & In-App Browser",
       "notesId": [
