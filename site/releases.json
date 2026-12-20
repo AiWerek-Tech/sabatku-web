@@ -1,18 +1,43 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "2.1.0",
-  "latestVersionCode": 31,
+  "latestVersion": "2.2.0",
+  "latestVersionCode": 32,
   "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "2.2.0",
+      "versionCode": 32,
+      "date": "2026-12-21",
+      "track": "play-production",
+      "badgeId": "Rilis fitur · Terbaru",
+      "badgeEn": "Feature release · Latest",
+      "headlineId": "Dashboard Sanctuary 4.0 Adaptif, Pusat Unduhan Terpadu, Direktori & Peta Offline, Statistik Advent, Ensiklopedia ESDA & Cadangan Drive",
+      "headlineEn": "Sanctuary 4.0 Adaptive Dashboard, Unified Download Center, Offline Church Directory & Map, Adventist Statistics, ESDA Encyclopedia & Drive Backup",
+      "notesId": [
+        "Dashboard Sanctuary 4.0 Editorial Adaptive: tata letak responsif 6-viewport dari ponsel mini hingga tablet/layar besar 12 kolom (Framed Sacred Horizon 8:4 berdampingan dengan Menuju Hari Sabat, fokus Hero 7:5, dan Compact Landscape Ribbon dengan navigasi auto-hide), CTA utama tampil langsung di layar pertama, Collapsing Frosted Top Bar, Coordinated Bottom Chrome Dock bebas tabrakan, nol duplikasi kartu, serta 100% kontras WCAG 2.1 AA.",
+        "Pusat Unduhan Terpadu: kelola seluruh unduhan Alkitab, Sekolah Sabat, Buku, Buku Lagu, Suara Pembaca, Direktori, dan Ensiklopedia dalam satu layar lengkap dengan jeda/lanjut resumable HTTP Range, proteksi kuota seluler (default konfirmasi >25 MB), Mini Live Transfer Pill, serta kelola penyimpanan.",
+        "Direktori Advent Nusantara, Jemaat Saya & Peta Offline (Connect 3.0): jelajahi gereja, sekolah (lengkap detail Dapodik & foto), rumah sakit, dan institusi Advent Indonesia–Malaysia–Timor-Leste melalui peta interaktif MapLibre, filter hingga kecamatan, personalisasi Jemaat Saya yang privat, dan rekomendasi gereja terdekat saat bepergian di hari Sabat.",
+        "Statistik Gereja Advent & Ensiklopedia Sejarah Advent (ESDA): dasbor pertumbuhan & keanggotaan jemaat dengan grafik interaktif dan ekspor laporan, kartu sejarah harian di beranda, serta mesin penerjemah istilah GMAHK offline.",
+        "Kelola Penyimpanan & Cadangan Google Drive privat (drive.appdata) dengan diagnostik status yang jelas, proteksi kuota sinkronisasi Firestore, migrasi basis data v11, serta perbaikan menyeluruh stabilitas Google Play Vitals (ANR, ForegroundService, WorkManager & SQLite)."
+      ],
+      "notesEn": [
+        "Sanctuary 4.0 Editorial Adaptive Dashboard: 6-viewport responsive layout from mini phones to 12-column tablets (8:4 Framed Sacred Horizon paired with Sabbath countdown, 7:5 focus hero stage, and Compact Landscape Ribbon with auto-hiding nav), above-the-fold primary CTA, Collapsing Frosted Top Bar, collision-free Coordinated Bottom Chrome Dock, zero duplicate cards, and 100% WCAG 2.1 AA contrast.",
+        "Unified Download Center: manage all Bible, Sabbath School, Book, Songbook, Reader Voice, Directory, and Encyclopedia downloads in one hub with resumable HTTP Range pause/resume, mobile data guardrails (>25 MB prompt by default), Mini Live Transfer Pill, and storage management.",
+        "Adventist Directory, My Church & Offline Map (Connect 3.0): browse Adventist churches, schools (with Dapodik stats & photos), hospitals, and institutions across Indonesia, Malaysia & Timor-Leste via interactive MapLibre maps, district filters, private My Church context, and Sabbath travel recommendations.",
+        "Adventist Church Statistics & ESDA Encyclopedia: interactive membership & growth charts with report export, daily Adventist history cards on Home, and an offline-capable GMAHK terminology translation engine.",
+        "Storage Management & private Google Drive backup (drive.appdata) with clear diagnostics, Firestore quota safeguards, Room database v11 migration, and comprehensive Google Play Vitals stability fixes (ANR, ForegroundService, WorkManager & SQLite)."
+      ],
+      "url": "https://github.com/AiWerek-Tech/sabatku-web/releases/tag/v2.2.0"
+    },
+    {
       "versionName": "2.1.0",
       "versionCode": 31,
       "date": "2026-12-13",
       "track": "play-production",
-      "badgeId": "Rilis fitur · Terbaru",
-      "badgeEn": "Feature release · Latest",
+      "badgeId": "Rilis fitur sebelumnya",
+      "badgeEn": "Previous feature release",
       "headlineId": "Dashboard Sanctuary 3.0 & Sacred Horizon, 119 Versi Alkitab Offline, Leksikon Bahasa Asli Indonesia & Atlas Peta Alkitab",
       "headlineEn": "Sanctuary 3.0 Dashboard & Sacred Horizon, 119 Offline Bibles, Bilingual Greek/Hebrew Lexicon & Interactive Bible Atlas",
       "notesId": [
