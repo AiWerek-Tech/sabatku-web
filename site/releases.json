@@ -1,18 +1,43 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "2.2.0",
-  "latestVersionCode": 32,
+  "latestVersion": "2.2.1",
+  "latestVersionCode": 33,
   "channel": "google-play-production",
   "webChangelogUrl": "https://aiwerek-tech.github.io/sabatku-web/#pembaruan",
   "playTestingUrl": "https://play.google.com/store/apps/details?id=id.sabatku.app",
   "releases": [
     {
+      "versionName": "2.2.1",
+      "versionCode": 33,
+      "date": "2026-12-26",
+      "track": "play-production",
+      "badgeId": "Rilis pembaruan · Terbaru",
+      "badgeEn": "Release update · Latest",
+      "headlineId": "Ensiklopedia ESDA Editorial & Terjemahan Hibrida Instan, Standarisasi Hierarki Resmi GMAHK, Sekolah Sabat Q1 2027 + Talking Points & Konten 2027",
+      "headlineEn": "Editorial ESDA Encyclopedia & Instant Hybrid Translation, Official SDA Hierarchy Alignment, Q1 2027 Sabbath School + Talking Points & 2027 Content",
+      "notesId": [
+        "Ensiklopedia Sejarah Advent (ESDA) Generasi Baru: Mode Baca Editorial bersih berstandar internasional lengkap dengan daftar isi interaktif, pengaturan nyaman baca Aa (14–22pt, Serif/Sans, 4 tema kertas: Otomatis, Ivory Sepia, Midnight, OLED), bilah progres baca, audio TTS, simpan artikel offline, salin sitasi akademis, pembersihan header web ESDA, serta artikel sejarah langsung untuk 100+ institusi, RS, universitas, sekolah, Uni & Daerah Misi/Konferens.",
+        "Mesin Terjemahan Hibrida Instan Online + Offline ML Kit: menerjemahkan artikel ESDA secara instan di jaringan seluler maupun Wi-Fi tanpa kendala unduhan tertahan, mendukung 4 mode bahasa (ID·GMAHK dengan glosarium resmi, Bilingual ID+EN berdampingan, ID·Standar, dan EN·Asli) serta kompatibilitas penuh R8 produksi.",
+        "Navigasi Ensiklopedia Cerdas & Standarisasi Hierarki Resmi GMAHK: riwayat navigasi bertingkat yang kembali tepat ke halaman dan posisi gulir sebelumnya, pembukaan artikel terkait selalu rapi dari awal judul, serta penyeragaman istilah resmi General Conference, Divisi, Uni, dan Daerah Misi/Konferens di seluruh modul Direktori, Jemaat Saya, Statistik, Ensiklopedia, dan Kalender.",
+        "Kesiapan Konten 2027 & Sekolah Sabat Triwulan I 2027: integrasi pelajaran Sekolah Sabat Dewasa Standar Bahasa Indonesia Q1 2027, dukungan suplemen Talking Points OTA, edisi dwibahasa 10 Hari Berdoa (Ten Days of Prayer) 2027, pratinjau Renungan Pagi 2027 (Surat Cinta bagi Dunia — Wilson Nadeak), jadwal multi-tahun 1 Pasal Sehari & widget, serta refleksi Tahun Baru matahari terbenam 2027.",
+        "Perbaikan batas aman layar (window insets) atas dan bawah pada dialog suplemen bacaan Sekolah Sabat untuk Android 15/16 serta peningkatan keandalan sinkronisasi konten tahunan."
+      ],
+      "notesEn": [
+        "Next-Generation ESDA Adventist Encyclopedia: international-grade Clean Editorial Reader featuring interactive Table of Contents, Aa Reading Comfort controls (14–22pt, Serif/Sans, 4 paper themes: Auto, Ivory Sepia, Midnight, OLED), reading progress indicator, TTS audio, offline article saving, academic citation copy, ESDA web header cleanup, and direct historical profiles for 100+ institutions, hospitals, universities, schools, Unions & Missions/Conferences.",
+        "Hybrid Instant Online + Offline ML Kit Translation Engine: translates ESDA articles immediately on cellular data or Wi-Fi without model-download stalls, offering 4 language modes (ID·GMAHK terminology, side-by-side Bilingual ID+EN, Standard ID, and Original EN) with full R8 production keep-rule hardening.",
+        "Smart Encyclopedia Navigation & Official SDA Hierarchy Alignment: step-by-step back stack preserving exact reading scroll positions, automatic scroll-to-top when opening related history articles, and unified official organizational terms (General Conference, Division, Union, Mission/Conference) across Directory, My Church, Statistics, Encyclopedia, and Church Calendar.",
+        "2027 Content Readiness & Q1 2027 Sabbath School: integrated Indonesian Q1 2027 Standard Adult Sabbath School lessons, OTA Talking Points supplement support, bilingual Ten Days of Prayer 2027, 2027 Morning Devotional preview (Surat Cinta bagi Dunia — Wilson Nadeak), multi-year 1 Chapter a Day schedule & widget sync, and 2027 sunset New Year reflection experience.",
+        "Fixed top and bottom system-bar window insets on Sabbath School study supplement dialogs across Android 15/16 and hardened annual content update validation."
+      ],
+      "url": "https://github.com/AiWerek-Tech/sabatku-web/releases/tag/v2.2.1"
+    },
+    {
       "versionName": "2.2.0",
       "versionCode": 32,
       "date": "2026-12-21",
       "track": "play-production",
-      "badgeId": "Rilis fitur · Terbaru",
-      "badgeEn": "Feature release · Latest",
+      "badgeId": "Rilis fitur sebelumnya",
+      "badgeEn": "Previous feature release",
       "headlineId": "Dashboard Sanctuary 4.0 Adaptif, Pusat Unduhan Terpadu, Direktori & Peta Offline, Statistik Advent, Ensiklopedia ESDA & Cadangan Drive",
       "headlineEn": "Sanctuary 4.0 Adaptive Dashboard, Unified Download Center, Offline Church Directory & Map, Adventist Statistics, ESDA Encyclopedia & Drive Backup",
       "notesId": [
